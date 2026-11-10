@@ -7,12 +7,12 @@
 </head>
 <body>
     Novo Pet:
-    <form action="salvar_paciente.php" method="post">
+    <form action="salvar_paciente.php" method="post" enctype="multipart/form-data">
         <label for="nome">Nome:</label>
         <input type="text" name="nome" id="nome" required>
         <br>
-        <label for="especie">Foto:</label>
-        <input type="file" name="foto_paciente" id="especie" required>
+        <label for="foto_paciente">Foto:</label>
+        <input type="file" name="foto_paciente" id="foto_paciente" required>
         <br>
         <label for="data_nascimento">Data de Nascimento:</label>
         <input type="date" name="data_nascimento" id="data_nascimento" required>
